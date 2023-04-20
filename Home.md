@@ -2,11 +2,24 @@
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#This-is-a-long-title-for-a-place-to-link-to)
 
-# Heading 1
+# My Topic Title
+## My topic subtitle
 
-Here is my text.
+Here comes my text. The next one is a set of steps:
+1. Step 1.
+2. Step 2....
 
-| Information type | Description |
+* 1. 1. 1. 
+1. 
+1. 
+
+> text for a quote 
+
+| col1 | col2| col3 |
+--- | --- | ---
+
+Tables in the wiki:
+| **Information type** | **Description** |
 --- | ---
 | Concept | Use it to provide conceptual information, answering the question "What is this?" |
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
