@@ -16,14 +16,15 @@ Here is my text.
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+### This is a long title for a place to link to!
+
+Welcome to the Sean-Travers wiki!
+
+[seanjetravers@msn.com](mailto:seanjetravers@msn.com)
+
 <div align="left">
       <a href="https://www.youtube.com/watch?v=X2lkvrMa27c">
          <img src="https://img.youtube.com/vi/X2lkvrMa27c/0.jpg" style="width:100%;">
       </a>
 </div>
 
-### This is a long title for a place to link to!
-
-Welcome to the Sean-Travers wiki!
-
-[seanjetravers@msn.com](mailto:seanjetravers@msn.com)
