@@ -1,3 +1,7 @@
+# Table of Contents
+1. [My Topic Title](#Heading-1)
+2. [My topic subtitle](#This-is-a-long-title-for-a-place-to-link-to)
+
 # Heading 1
 
 Here is my text.
@@ -10,6 +14,16 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=X2lkvrMa27c">
+         <img src="https://img.youtube.com/vi/X2lkvrMa27c/0.jpg" style="width:100%;">
+      </a>
+</div>
+
+### This is a long title for a place to link to!
 
 Welcome to the Sean-Travers wiki!
+
+[seanjetravers@msn.com](mailto:seanjetravers@msn.com)
