@@ -1,0 +1,21 @@
+[id="contributing-to-docs-doc-guidelines"]
+= Local API
+include::_attributes/common-attributes.adoc
+
+:toc: macro
+
+Fing can run a local HTTP API. A local HTTP API detects the presence of devices and provides information about these devices. This information can be used for IoT integrations.
+
+== How to run a local HTTP API:
+
+<1> From Overview, click your username at the bottom left of the page.
+<2> Click Preferences in the window that pops up. This will open another window called App preferences.
+<3> Click the Local API tab at the top of the window.
+<4> Turn on the on/off switch beside Enable local API.
+<5> Type the selected Port and API Key in the two search bars.
++
+[NOTE]
+====
+* This feature is only available on Fing Desktop.
+====
++
